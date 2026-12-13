@@ -1,0 +1,19 @@
+ - 10203033 - Frais d'enquete de commodo et d'incommodo
+ - 40201016 - Taxe sur le transport public des voyageurs
+ - 40101018 - Taxe principale d'abattage 
+ - 40101011 - Taxe sur les debits de boissons
+ - 30101014 - Taxe sur les terrains urbains non batis
+ - 30102022 - Redevance d'occupation temporaire du domain public communal pour un usage lie a la construction
+ - 10103031 - Droit d'etat civil
+ - 10403031 - Ristourne sur les recettes realisees pour le compte des tiers
+ - 40102026 - Produit de location des locaux a usage commercial ou professionnel
+ - 40102037 - Redevance d'occupation temporaire du domain public communale pour un usage comercial
+ - 40203033 - Droit de stationnement sur les vehcules affecter a un transport public de voyageurs
+ - 40102038 - Redevance d'occupation temporaire du domain public communal par des biens meubles et immeubles
+ - 30101015 - Taxe sur les operations de construction
+ - 10101011 - Taxe de legalisation des signatures et de certification des documents
+ - 40102031 - Produit de location d'autre biens
+ - 20103031 - Remboursement des frais des transport effectues par l'ambulance communale
+ - 40102023 - Droits de stationnement et d'entree aux souks hebdomadaires
+ - 3101000001 - SURTAXE D'ABATTAGE EN FAVEUR DE BIENFAISANCE  => 'CAS'
+ - 310012000533 - Taxe d'abattage => 'TS'
